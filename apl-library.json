@@ -1,0 +1,18 @@
+{
+  "name": "cvxpy",
+  "version": "1.0.0",
+  "title": "مكتبة cvxpy للغة APL",
+  "description": "التحسين المحدب. كلمات عربية للغة APL تلف حزمة cvxpy.",
+  "entry": "cvxpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cvxpy"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cvxpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cvxpy"
+}
